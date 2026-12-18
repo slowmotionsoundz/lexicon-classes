@@ -68,5 +68,15 @@
     "description": "A scheduling and route-planning tool for delivery drivers and work crews, inspired by my years in freight and utility dispatch.",
     "link": "#",
     "github": "https://github.com/slowmotionsoundz/lexicon-classes"
+  },
+  {
+    "id": 8,
+    "title": "HIK Today",
+    "type": "Club & Sports Tech",
+    "status": "live",
+    "tags": ["ASP.NET Core", "SQLite", "Live RSVP", "XPS Sync"],
+    "description": "A mobile first team hub for HIK Football U14 that brings schedules, pitch maps, live weather, and real time player attendance into one place.",
+    "link": "https://hik-today.fly.dev",
+    "github": "https://github.com/slowmotionsoundz/hik-today"
   }
 ]
