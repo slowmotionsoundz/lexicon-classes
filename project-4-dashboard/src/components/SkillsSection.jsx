@@ -1,21 +1,21 @@
 const skillGroups = [
   {
     title: "Web Development",
-    description: "Building fast, modern websites that look great and work smoothly on phones, tablets, and computers.",
-    skills: ["React 19", "JavaScript", "Vite", "HTML5", "CSS3 (Grid & Flexbox)"],
-    example: "Interactive web dashboards with live search, filtering, and responsive layouts."
+    description: "Building fast, modern web applications that look great and work smoothly on phones, tablets, and computers.",
+    skills: ["React 19", "TypeScript", "Next.js", "JavaScript", "Vite", "HTML5 / CSS3", "Tailwind CSS"],
+    example: "EcoDrive Car Rental, ClubLink Athlete Transit, and responsive dashboards with live search and filtering."
   },
   {
-    title: "Business Logic & Tools",
-    description: "Writing code behind the scenes to handle numbers, tax rules, and delivery schedules.",
-    skills: ["C# .NET", "Object-Oriented Design", "VAT & Tax Math", "Route Planning"],
-    example: "Automated billing tools that calculate European sales tax and plan delivery routes."
+    title: "Backend, Cloud & Databases",
+    description: "Building full-stack APIs, real-time features, relational databases, and cloud-hosted business systems.",
+    skills: ["C# .NET", "ASP.NET Core", "SQLite & Database Design", "SignalR", "Microsoft Azure (Training)", "Firebase", "Stripe & Swish"],
+    example: "HIK Today live team hub on Fly.io, ClubLink dual Swish/Stripe billing, and European VAT & routing logic."
   },
   {
     title: "Tools & Team Experience",
-    description: "Industry-standard coding tools backed by 20+ years of running a company and managing teams.",
-    skills: ["Git & GitHub", "GitHub Pages", "ESLint", "Team Management", "Operations"],
-    example: "Running international studio locations, teaching workshops, and meeting strict deadlines."
+    description: "Industry-standard coding and deployment tools backed by 20+ years of running a company and managing teams.",
+    skills: ["Git & GitHub", "GitHub Actions / Pages", "Fly.io", "Vercel", "ESLint", "Team Management", "Operations"],
+    example: "Automated CI/CD deployments, 20+ years running international studio locations, and meeting strict deadlines."
   }
 ];
 
