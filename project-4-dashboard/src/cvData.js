@@ -6,8 +6,13 @@ const cvHistory = [
     company: "Lexicon IT Pro",
     date: "Skåne County, Sweden (Present)",
     badge: "Current",
-    highlights: ["React, Vite, and JavaScript", "C# .NET and Object-Oriented Programming", "Building practical tools for payments and taxes"],
-    details: "Studying software development while building real web applications. I focus on practical tools for payments, tax math, and delivery routes, alongside clean React websites."
+    highlights: [
+      "C# .NET, ASP.NET Core & Object-Oriented Programming",
+      "React 19, TypeScript, Next.js & Modern Web Development",
+      "Database Management (SQLite) & Microsoft Azure Cloud Training",
+      "Live Full-Stack Apps: HIK Today (Fly.io) & ClubLink (Firebase, Stripe & Swish)"
+    ],
+    details: "Completing an intensive software development curriculum covering C# .NET, OOP, database management, modern web development, and Microsoft Azure cloud training. Alongside coursework, I have shipped production web applications including HIK Today (ASP.NET Core, SQLite, SignalR on Fly.io), ClubLink Athlete Transit (React 19, TypeScript, Firebase, Stripe & Swish), and EcoDrive."
   },
   {
     id: 2,
