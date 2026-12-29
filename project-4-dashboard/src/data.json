@@ -4,7 +4,11 @@
     "title": "Modern CV Website",
     "type": "HTML/CSS",
     "status": "live",
-    "tags": ["HTML5", "CSS3", "Responsive"],
+    "tags": [
+      "HTML5",
+      "CSS3",
+      "Responsive"
+    ],
     "description": "A clean online resume built to show semantic web structure, responsive layout, and accessibility.",
     "link": "https://slowmotionsoundz.github.io/lexicon-classes/project1-cv/",
     "github": "https://github.com/slowmotionsoundz/lexicon-classes/tree/main/project1-cv"
@@ -14,7 +18,11 @@
     "title": "Business Website (EQ Labs)",
     "type": "HTML/CSS & JavaScript",
     "status": "live",
-    "tags": ["JavaScript", "HTML/CSS", "Flexbox"],
+    "tags": [
+      "JavaScript",
+      "HTML/CSS",
+      "Flexbox"
+    ],
     "description": "A website for an international music company and recording studio, with interactive sections and mobile-friendly design.",
     "link": "https://slowmotionsoundz.github.io/lexicon-classes/project-2-business/",
     "github": "https://github.com/slowmotionsoundz/lexicon-classes/tree/main/project-2-business"
@@ -24,7 +32,11 @@
     "title": "Personal Portfolio Hub",
     "type": "React",
     "status": "live",
-    "tags": ["React", "Vite", "SPA"],
+    "tags": [
+      "React",
+      "Vite",
+      "SPA"
+    ],
     "description": "A single-page React app that serves as a central home for my projects, coursework, and background.",
     "link": "https://slowmotionsoundz.github.io/lexicon-classes/project-3-portfolio/",
     "github": "https://github.com/slowmotionsoundz/lexicon-classes/tree/main/project-3-portfolio"
@@ -34,7 +46,12 @@
     "title": "EcoDrive Car Rental",
     "type": "React",
     "status": "live",
-    "tags": ["React 19", "Vite", "React Router", "Fleet Telemetry"],
+    "tags": [
+      "React 19",
+      "Vite",
+      "React Router",
+      "Fleet Telemetry"
+    ],
     "description": "An eco-friendly electric vehicle rental platform featuring EV fleet discovery, battery telemetry, instant booking workflows, and carbon offset tracking.",
     "link": "https://slowmotionsoundz.github.io/ecodrive-car-rental/",
     "github": "https://github.com/slowmotionsoundz/ecodrive-car-rental"
@@ -44,7 +61,13 @@
     "title": "ClubLink Athlete Transit",
     "type": "React & Business Systems",
     "status": "live",
-    "tags": ["React 19", "TypeScript", "Firebase", "Stripe & Swish", "GPS Telemetry"],
+    "tags": [
+      "React 19",
+      "TypeScript",
+      "Firebase",
+      "Stripe & Swish",
+      "GPS Telemetry"
+    ],
     "description": "Cross-border athlete transportation and logistics platform connecting Sweden and Denmark. Features live GPS driver dispatch, 7-day booking matrix, automated seat allocation, and dual Swish/Stripe billing.",
     "link": "https://goclublink.com",
     "github": "https://github.com/slowmotionsoundz/clublink-app"
@@ -54,7 +77,11 @@
     "title": "European VAT Billing Tool",
     "type": "Business Systems",
     "status": "prototype",
-    "tags": ["Math & Logic", "Tax Rules", "State"],
+    "tags": [
+      "Math & Logic",
+      "Tax Rules",
+      "State"
+    ],
     "description": "A tool that handles recurring subscription payments and automatically figures out European sales tax (VAT) for different countries.",
     "link": "#",
     "github": "https://github.com/slowmotionsoundz/lexicon-classes/tree/main/project-4-dashboard"
@@ -64,7 +91,10 @@
     "title": "Logistics Routing Engine",
     "type": "Business Systems",
     "status": "prototype",
-    "tags": ["Route Planning", "Scheduling"],
+    "tags": [
+      "Route Planning",
+      "Scheduling"
+    ],
     "description": "A scheduling and route-planning tool for delivery drivers and work crews, inspired by my years in freight and utility dispatch.",
     "link": "#",
     "github": "https://github.com/slowmotionsoundz/lexicon-classes"
@@ -74,9 +104,76 @@
     "title": "HIK Today",
     "type": "Club & Sports Tech",
     "status": "live",
-    "tags": ["ASP.NET Core", "SQLite", "Live RSVP", "XPS Sync"],
+    "tags": [
+      "ASP.NET Core",
+      "SQLite",
+      "Live RSVP",
+      "XPS Sync"
+    ],
     "description": "A mobile first team hub for HIK Football U14 that brings schedules, pitch maps, live weather, and real time player attendance into one place.",
     "link": "https://hik-today.fly.dev",
     "github": "https://github.com/slowmotionsoundz/hik-today"
+  },
+  {
+    "id": 9,
+    "title": "Yoma Bilar AB",
+    "type": "React & Business Systems",
+    "status": "live",
+    "tags": [
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS",
+      "Vite",
+      "Blocket Sync"
+    ],
+    "description": "Car dealership and vehicle showroom web app for Yoma Bilar AB, featuring automated Blocket inventory syncing and responsive showroom browsing.",
+    "link": "https://yoma-bilar-ab.vercel.app",
+    "github": "https://github.com/slowmotionsoundz/yoma-bilar-ab"
+  },
+  {
+    "id": 10,
+    "title": "SkåneVan Self-Service Rental",
+    "type": "React & Business Systems",
+    "status": "live",
+    "tags": [
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS",
+      "Stripe",
+      "Vercel Functions",
+      "QR"
+    ],
+    "description": "Mobile-first self-service van rental platform in Eslöv, Sweden with Stripe checkout, serverless Vercel Functions, and QR-based pickup workflows.",
+    "link": "https://skanevan.vercel.app",
+    "github": "https://github.com/slowmotionsoundz/skanevan"
+  },
+  {
+    "id": 11,
+    "title": "Farozoner AB",
+    "type": "React & Business Systems",
+    "status": "live",
+    "tags": [
+      "React 19",
+      "Vite",
+      "Vercel Analytics",
+      "WebP"
+    ],
+    "description": "Property portfolio and company news website for Farozoner AB in Landskrona, optimized with WebP imagery and Vercel Speed Insights.",
+    "link": "https://farozoner-ab.vercel.app",
+    "github": "https://github.com/slowmotionsoundz/farozoner-ab"
+  },
+  {
+    "id": 12,
+    "title": "Comedy Klipps Pipeline",
+    "type": "Business Systems",
+    "status": "prototype",
+    "tags": [
+      "Python",
+      "Automation",
+      "Media Pipeline"
+    ],
+    "description": "Automated podcast and stand-up video clipping pipeline, custom skill tooling, branding, and archive backlog manager.",
+    "link": "https://github.com/slowmotionsoundz/comedy-klipps",
+    "github": "https://github.com/slowmotionsoundz/comedy-klipps"
   }
 ]
