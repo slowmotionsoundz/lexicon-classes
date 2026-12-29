@@ -3,13 +3,13 @@ const skillGroups = [
     title: "Web Development",
     description: "Building fast, modern web applications that look great and work smoothly on phones, tablets, and computers.",
     skills: ["React 19", "TypeScript", "Next.js", "JavaScript", "Vite", "HTML5 / CSS3", "Tailwind CSS"],
-    example: "EcoDrive Car Rental, ClubLink Athlete Transit, and responsive dashboards with live search and filtering."
+    example: "Yoma Bilar AB, Farozoner AB, SkåneVan, EcoDrive, and ClubLink Athlete Transit."
   },
   {
     title: "Backend, Cloud & Databases",
     description: "Building full-stack APIs, real-time features, relational databases, and cloud-hosted business systems.",
-    skills: ["C# .NET", "ASP.NET Core", "SQLite & Database Design", "SignalR", "Microsoft Azure (Training)", "Firebase", "Stripe & Swish"],
-    example: "HIK Today live team hub on Fly.io, ClubLink dual Swish/Stripe billing, and European VAT & routing logic."
+    skills: ["C# .NET", "ASP.NET Core", "Python", "SQLite & Database Design", "SignalR", "Microsoft Azure (Training)", "Firebase", "Vercel Functions", "Stripe & Swish"],
+    example: "SkåneVan self-service Stripe & QR checkout, HIK Today on Fly.io, ClubLink Swish/Stripe billing, and Comedy Klipps automation."
   },
   {
     title: "Tools & Team Experience",
