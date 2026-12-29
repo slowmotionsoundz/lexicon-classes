@@ -10,9 +10,10 @@ const cvHistory = [
       "C# .NET, ASP.NET Core & Object-Oriented Programming",
       "React 19, TypeScript, Next.js & Modern Web Development",
       "Database Management (SQLite) & Microsoft Azure Cloud Training",
-      "Live Full-Stack Apps: HIK Today (Fly.io) & ClubLink (Firebase, Stripe & Swish)"
+      "Live Full-Stack & Client Apps: Yoma Bilar AB, SkåneVan, Farozoner AB, HIK Today & ClubLink",
+      "Python Automation & Serverless Workflows (Vercel Functions, Stripe, QR)"
     ],
-    details: "Completing an intensive software development curriculum covering C# .NET, OOP, database management, modern web development, and Microsoft Azure cloud training. Alongside coursework, I have shipped production web applications including HIK Today (ASP.NET Core, SQLite, SignalR on Fly.io), ClubLink Athlete Transit (React 19, TypeScript, Firebase, Stripe & Swish), and EcoDrive."
+    details: "Completing an intensive software development curriculum covering C# .NET, OOP, database management, modern web development, and Microsoft Azure cloud training. Alongside coursework, I have shipped production web applications for clients and communities—including Yoma Bilar AB, SkåneVan (self-service rental with Stripe & QR), Farozoner AB, HIK Today (ASP.NET Core, SQLite, SignalR on Fly.io), ClubLink Athlete Transit, and EcoDrive."
   },
   {
     id: 2,
